@@ -47,6 +47,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-weight: 700; font-size: 15px; color: var(--text);
   background: color-mix(in srgb, var(--bg3) 88%, transparent); border: 1px solid var(--border2);
 }
+.btn-ic { width: 20px; height: 20px; margin-right: 9px; flex: none; }
 .btn:hover { text-decoration: none; background: var(--bg4); border-color: var(--text3); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: #14100C; }
 .btn.primary:hover { background: color-mix(in srgb, var(--accent) 85%, white); }
